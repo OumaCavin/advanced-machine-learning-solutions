@@ -1,0 +1,49 @@
+erDiagram
+    QUESTION {
+        int id PK
+        string text
+        string theme
+        string classification
+        string recommendation
+        float similarity
+        int canonicalId FK
+        int groupId FK
+        int answerId FK
+    }
+
+    CLUSTER {
+        int groupId PK
+        int canonicalId FK
+        int size
+        float maxSimilarity
+    }
+
+    THEME {
+        string key PK
+        string label
+        string description
+        int count
+    }
+
+    ANSWER {
+        int id PK
+        string question
+        int wordCount
+        string html
+    }
+
+    STATS {
+        int questionMarkCount
+        int questionCount
+        int uniqueCount
+        int duplicateCount
+        int nearDuplicateCount
+        int clusterCount
+        int themeCount
+    }
+
+    QUESTION }o--|| CLUSTER : "belongs to"
+    QUESTION }o--|| THEME : "classified as"
+    QUESTION }o--o| ANSWER : "answered by"
+    CLUSTER ||--o{ QUESTION : "contains"
+    STATS }o--|| THEME : "aggregates"

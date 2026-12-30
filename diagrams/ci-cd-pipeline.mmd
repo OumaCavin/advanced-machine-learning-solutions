@@ -1,0 +1,47 @@
+flowchart LR
+    subgraph Trigger["Triggers"]
+        PUSH["Push to main"]
+        PR["Pull request"]
+        TAG["Release tag"]
+        SCHED["Weekly schedule"]
+    end
+
+    subgraph Gates["Quality gates - ci.yml"]
+        LINT["ruff lint"]
+        TEST["pytest suite"]
+        BRAND["Branding and language scan"]
+        JSON["JSON schema and payload checks"]
+        DRIFT["Pipeline drift check<br/>regenerate and diff"]
+        DIAG["Diagram drift check<br/>re-render and diff"]
+    end
+
+    subgraph Deploy["Delivery - deploy-pages.yml"]
+        BUILD["Assemble app bundle"]
+        ASSET["Optimise images and assets"]
+        PAGE["Upload artifact"]
+        PUBLISH["Publish to GitHub Pages"]
+    end
+
+    subgraph Serve["Serving"]
+        URL["https://OumaCavin.github.io/<br/>advanced-machine-learning-solutions/"]
+        CACHE["CDN edge cache"]
+        USER["Reader"]
+    end
+
+    PUSH --> LINT
+    PR --> LINT
+    TAG --> LINT
+    SCHED --> DRIFT
+    LINT --> TEST --> BRAND --> JSON --> DRIFT --> DIAG
+    DIAG -->|"pass"| BUILD
+    DIAG -->|"fail"| STOP["Block the release"]
+    BUILD --> ASSET --> PAGE --> PUBLISH --> URL --> CACHE --> USER
+
+    classDef trigger fill:#dbeafe,stroke:#3b82f6,color:#1e3a8a
+    classDef gate fill:#fef3c7,stroke:#f59e0b,color:#78350f
+    classDef deliver fill:#d1fae5,stroke:#10b981,color:#065f46
+    classDef bad fill:#ffe4e6,stroke:#f43f5e,color:#881337
+    class PUSH,PR,TAG,SCHED trigger
+    class LINT,TEST,BRAND,JSON,DRIFT,DIAG gate
+    class BUILD,ASSET,PAGE,PUBLISH,URL,CACHE,USER deliver
+    class STOP bad

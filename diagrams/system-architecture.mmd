@@ -1,0 +1,58 @@
+flowchart TB
+    subgraph Source["Source Layer"]
+        DOCX["Source Word document<br/>question set and answers"]
+        RAW["Extracted markdown<br/>data/raw/"]
+    end
+
+    subgraph Pipeline["Offline Pipeline - Python 3.11"]
+        SAN["sanitize_docx<br/>Latin typeface aliases"]
+        EXT["extract<br/>questions, answers, question marks"]
+        CLS["classify<br/>duplicates, themes, decisions"]
+        BUILD["build_site<br/>JSON payload"]
+        DIAG["render_diagrams<br/>mermaid to SVG"]
+    end
+
+    subgraph Artifact["Committed Artefacts"]
+        JSON["app/data/*.json"]
+        SVG["app/assets/img/diagrams/*.svg"]
+        REPORT["reports/question-analysis.md"]
+    end
+
+    subgraph Web["Static Web Application"]
+        HTML["index.html"]
+        CSS["assets/css/styles.css"]
+        JS["assets/js/app.js"]
+        DATA["Fetched JSON payloads"]
+    end
+
+    subgraph Hosting["Hosting"]
+        PAGES["GitHub Pages<br/>via GitHub Actions"]
+    end
+
+    DOCX --> SAN
+    SAN --> RAW
+    SAN --> EXT
+    RAW --> EXT
+    EXT --> CLS
+    CLS --> BUILD
+    BUILD --> JSON
+    BUILD --> REPORT
+    DIAG --> SVG
+    HTML --> CSS
+    HTML --> JS
+    JS --> DATA
+    JSON --> DATA
+    SVG --> HTML
+    DATA --> PAGES
+    HTML --> PAGES
+
+    classDef source fill:#dbeafe,stroke:#3b82f6,color:#1e3a8a
+    classDef proc fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
+    classDef art fill:#d1fae5,stroke:#10b981,color:#065f46
+    classDef web fill:#fef3c7,stroke:#f59e0b,color:#78350f
+    classDef host fill:#ffe4e6,stroke:#f43f5e,color:#881337
+    class DOCX,RAW source
+    class SAN,EXT,CLS,BUILD,DIAG proc
+    class JSON,SVG,REPORT art
+    class HTML,CSS,JS,DATA web
+    class PAGES host

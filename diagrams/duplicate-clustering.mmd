@@ -1,0 +1,38 @@
+flowchart TB
+    subgraph STEP1["1. Build the similarity graph"]
+        A1["For every pair of questions"] --> A2{"Normalised forms equal?"}
+        A2 -->|"yes"| A3["Edge with weight 1.00"]
+        A2 -->|"no"| A4["Compute TF-IDF cosine"]
+        A4 --> A5["Compute difflib ratio"]
+        A5 --> A6{"Either signal clears<br/>its threshold?"}
+        A6 -->|"yes"| A3
+        A6 -->|"no"| A7["No edge"]
+    end
+
+    subgraph STEP2["2. Anchor instead of chaining"]
+        B1["For each question in document order"] --> B2["Compare against cluster canonicals"]
+        B2 --> B3{"A canonical matches?"}
+        B3 -->|"yes, best match"| B4["Join that cluster"]
+        B3 -->|"no"| B5["Open a new cluster"]
+    end
+
+    subgraph STEP3["3. Elect the canonical"]
+        C1["Score every member on clarity"] --> C2["Elect the clearest phrasing"]
+        C2 --> C3{"Still clears the threshold<br/>against the new canonical?"}
+        C3 -->|"yes"| C4["Keep in cluster"]
+        C3 -->|"no"| C5["Eject into its own cluster"]
+    end
+
+    A3 --> B1
+    A7 --> B1
+    B4 --> C1
+    B5 --> C1
+    C4 --> D1["Cluster with a canonical<br/>and a written decision"]
+    C5 --> D1
+
+    classDef good fill:#d1fae5,stroke:#10b981,color:#065f46
+    classDef warn fill:#fef3c7,stroke:#f59e0b,color:#78350f
+    classDef bad fill:#ffe4e6,stroke:#f43f5e,color:#881337
+    class A3,C4,D1 good
+    class A6,B3,C3 warn
+    class A7,C5 bad

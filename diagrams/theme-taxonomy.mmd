@@ -1,0 +1,35 @@
+flowchart TB
+    ROOT["Every question in the corpus"] --> GEN["Generative AI and Multimodal Learning"]
+    ROOT --> RL["Reinforcement Learning and Control"]
+    ROOT --> CLU["Unsupervised Learning and Clustering"]
+    ROOT --> EVA["Model Evaluation and Metrics"]
+    ROOT --> CLS["Classification and Decision Boundaries"]
+    ROOT --> REG["Supervised Learning and Regression"]
+    ROOT --> BIAS["Bias, Variance and Fairness"]
+    ROOT --> DATA["Data Preparation and Quality"]
+    ROOT --> MLOPS["Model Deployment and Lifecycle"]
+    ROOT --> DL["Neural Networks and Representation Learning"]
+    ROOT --> PARA["ML Paradigms and Problem Framing"]
+    ROOT --> PROB["Applied Problem Solving and Case Studies"]
+
+    ROOT -->|"comparative paradigm rule"| PARA
+    ROOT -->|"word boundary keyword match"| GEN
+
+    GEN --> G1["text, image, audio and video generation"]
+    RL --> R1["policies, Q-learning, planning, bandits"]
+    CLU --> C1["k-means, k-medoids, hierarchical, density based"]
+    EVA --> E1["ROC, AUC, precision, recall, F1, cost"]
+    CLS --> L1["binary, multiclass, multi-label, imbalance"]
+    REG --> G2["linear regression, gradient descent, losses"]
+    BIAS --> B1["prediction bias, variance, fairness"]
+    DATA --> D1["missing values, outliers, encoding, scaling"]
+    MLOPS --> M1["pipelines, reproducibility, monitoring"]
+    DL --> N1["perceptrons, activations, embeddings, regularisation"]
+    PROB --> P1["healthcare, traffic, property, robotics"]
+
+    classDef root fill:#4f46e5,stroke:#312e81,color:#ffffff
+    classDef branch fill:#e0e7ff,stroke:#6366f1,color:#312e81
+    classDef leaf fill:#f1f5f9,stroke:#94a3b8,color:#334155
+    class ROOT root
+    class GEN,RL,CLU,EVA,CLS,REG,BIAS,DATA,MLOPS,DL,PARA,PROB branch
+    class G1,R1,C1,E1,L1,G2,B1,D1,M1,N1,P1 leaf

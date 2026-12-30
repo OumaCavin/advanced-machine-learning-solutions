@@ -1,0 +1,25 @@
+flowchart TB
+    A["Question appears in the<br/>source Word document"] --> B["Paragraph ends with a question mark"]
+    B --> C["Recorded in the inventory<br/>with a stable question id"]
+    C --> D["Normalised for comparison"]
+    D --> E{"Equivalent phrasing<br/>elsewhere?"}
+    E -->|"no"| F["Unique<br/>retain"]
+    E -->|"yes, identical"| G["Duplicate<br/>merge"]
+    E -->|"yes, reworded"| H["Near-duplicate<br/>consolidate"]
+    F --> I["Answer matched by heading"]
+    G --> I
+    H --> I
+    I --> J["Answer matched by similarity<br/>for exam-styled variants"]
+    J --> K["Published to questions.json<br/>with theme, decision and rationale"]
+    K --> L["Rendered in the inventory table"]
+    L --> M["Audit trail in the detail drawer"]
+    M --> N["Reader opens the linked answer"]
+
+    classDef unique fill:#d1fae5,stroke:#10b981,color:#065f46
+    classDef dup fill:#ffe4e6,stroke:#f43f5e,color:#881337
+    classDef near fill:#fef3c7,stroke:#f59e0b,color:#78350f
+    classDef plain fill:#e2e8f0,stroke:#64748b,color:#1e293b
+    class F unique
+    class G dup
+    class H near
+    class A,B,C,D,E,I,J,K,L,M,N plain

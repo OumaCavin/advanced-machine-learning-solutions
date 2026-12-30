@@ -1,0 +1,41 @@
+flowchart TB
+    subgraph GitHub["GitHub"]
+        REPO["Repository<br/>OumaCavin/advanced-<br/>machine-learning-solutions"]
+        ACT["GitHub Actions runner"]
+        ART["Pages artifact"]
+        PAGES["GitHub Pages<br/>project site"]
+    end
+
+    subgraph Origin["Origin"]
+        GITHUBAPI["github.com<br/>commit history and releases"]
+        RAW["raw.githubusercontent.com<br/>source data and reports"]
+    end
+
+    subgraph Client["Client"]
+        BROWSER["Browser"]
+        LOCAL["local preview<br/>python -m http.server"]
+        CACHE["Browser cache"]
+    end
+
+    subgraph Consumer["Consumer"]
+        READER["Reader or examiner"]
+        MARKER["Marker or lecturer"]
+    end
+
+    REPO --> ACT
+    ACT --> ART
+    ART --> PAGES
+    PAGES --> BROWSER
+    BROWSER --> CACHE
+    CACHE --> READER
+    REPO --> GITHUBAPI
+    REPO --> RAW
+    GITHUBAPI --> MARKER
+    LOCAL --> BROWSER
+
+    classDef gh fill:#dbeafe,stroke:#3b82f6,color:#1e3a8a
+    classDef serve fill:#d1fae5,stroke:#10b981,color:#065f46
+    classDef client fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
+    class REPO,ACT,ART,PAGES,GITHUBAPI,RAW gh
+    class PAGES serve
+    class BROWSER,LOCAL,CACHE client

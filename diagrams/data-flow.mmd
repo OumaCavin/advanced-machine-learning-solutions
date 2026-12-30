@@ -1,0 +1,24 @@
+flowchart LR
+    DOC["Source document<br/>3309 paragraphs, 4 tables"] --> P1["Read paragraphs and table cells"]
+    P1 --> P2["Count literal question marks<br/>530 characters"]
+    P1 --> P3["Collect paragraphs ending in a<br/>question mark - 508 questions"]
+    RAW["Answers markdown<br/>6574 lines"] --> P4["Split on fully bolded<br/>question headings - 484 answers"]
+    P3 --> P5["Normalise every question"]
+    P4 --> P5
+    P5 --> P6["Exact match on normalised form"]
+    P6 --> P7["TF-IDF cosine similarity"]
+    P6 --> P8["difflib character ratio"]
+    P7 --> P9["Anchor clusters on canonical"]
+    P8 --> P9
+    P9 --> P10["Elect canonical, eject weak members"]
+    P10 --> P11["Assign theme, write decision"]
+    P11 --> P12["Match each question to an answer"]
+    P12 --> OUT1["app/data/questions.json"]
+    P12 --> OUT2["app/data/analysis.json"]
+    P12 --> OUT3["app/data/answers.json"]
+    P12 --> OUT4["reports/question-analysis.md"]
+
+    classDef step fill:#eef2ff,stroke:#6366f1,color:#312e81
+    classDef out fill:#ecfdf5,stroke:#10b981,color:#064e3b
+    class P1,P2,P3,P4,P5,P6,P7,P8,P9,P10,P11,P12 step
+    class OUT1,OUT2,OUT3,OUT4 out

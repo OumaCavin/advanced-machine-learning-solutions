@@ -1,0 +1,33 @@
+flowchart TB
+    START(["Question text"]) --> NORM["Normalise<br/>lowercase, strip Markdown and punctuation,<br/>remove exam marker, drop stop words"]
+    NORM --> EXACT{"Normalised form<br/>already seen?"}
+    EXACT -->|"yes"| DUP["Classification: Duplicate"]
+    EXACT -->|"no"| SIM{"Cosine or ratio<br/>clears threshold?"}
+    SIM -->|"no"| UNIQ["Classification: Unique"]
+    SIM -->|"yes"| NEAR["Classification: Near-duplicate"]
+    DUP --> DEC
+    NEAR --> DEC
+    UNIQ --> DEC
+
+    subgraph ANCHOR["Canonical-anchored clustering"]
+        A1["Compare against cluster canonicals"] --> A2["Best match above threshold"]
+        A2 --> A3["Join that cluster"]
+        A3 --> A4["Otherwise start a new cluster"]
+    end
+
+    SIM -.-> A1
+
+    DEC["Retention decision"] --> DEC1["Retain<br/>canonical of the cluster"]
+    DEC --> DEC2["Merge<br/>identical wording"]
+    DEC --> DEC3["Consolidate<br/>reworded variant"]
+
+    RATIONALE["Written rationale naming<br/>the target question"] --> DEC
+
+    classDef good fill:#d1fae5,stroke:#10b981,color:#065f46
+    classDef warn fill:#fef3c7,stroke:#f59e0b,color:#78350f
+    classDef bad fill:#ffe4e6,stroke:#f43f5e,color:#881337
+    classDef neutral fill:#e2e8f0,stroke:#64748b,color:#1e293b
+    class UNIQ,DEC1 good
+    class NEAR,DEC3 warn
+    class DUP,DEC2 bad
+    class NORM,START,RATIONALE neutral
