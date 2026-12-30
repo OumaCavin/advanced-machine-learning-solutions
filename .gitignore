@@ -1,0 +1,80 @@
+# ==============================================================================
+# SDS 6217 Advanced Machine Learning - Question Analysis Platform
+# ==============================================================================
+
+# ---- Python -----------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+pip-wheel-metadata/
+
+# ---- Virtual environments ----------------------------------------------------
+.venv/
+venv/
+ENV/
+env/
+.env
+.env.*
+!.env.example
+
+# ---- Testing and tooling caches ---------------------------------------------
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.cover
+
+# ---- Node (used only for Mermaid diagram rendering) --------------------------
+node_modules/
+.npm/
+*.tsbuildinfo
+
+# ---- Local pipeline output (regenerate with: make pipeline) -----------------
+app/data/generated/
+reports/generated/
+
+# ---- Agent harness directories (not part of the project) --------------------
+.mavis/
+.watermark/
+.claude/
+.skills/
+.home/
+.archon/
+browser/
+tmp
+workspace.json
+
+# ---- Original assignment file ------------------------------------------------
+# The committed, sanitised copy under data/source/ is the canonical input.
+# The untouched original stays out of the repository.
+user_input_files/
+
+# ---- OS / editor noise -------------------------------------------------------
+.DS_Store
+Thumbs.db
+.nfs*
+*.swp
+*~
+.idea/
+.vscode/
