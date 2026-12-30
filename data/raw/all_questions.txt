@@ -1,0 +1,484 @@
+**How do supervised, unsupervised, and reinforcement learning methods differ?**
+**How does Generative AI combine different learning methods?**
+**How does generative AI use text inputs to create code?**
+**How does reinforcement learning refine generative model outputs?**
+**What kind of rewards and penalties train these models?**
+**How does AlphaGo use policies to win at Go?**
+**How do these models decide between rewards and penalties?**
+**How can reinforcement learning help robots learn to walk?**
+**Can these models apply rewards to tasks like summarization?**
+**How does the model learn to edit photos using reinforcement learning?**
+**How can AI automatically improve the quality of low-resolution images?**
+**How do models remove distracting backgrounds from product photos?**
+**How can models combine text and images to generate videos?**
+**What other data combinations can generative models use?**
+**What is the difference between text-to-speech and text-to-code models?**
+**What is the difference between binary and multiclass classification?**
+**Can generative AI combine audio and video for new content?**
+**What types of audio content can generative AI produce?**
+**Can generative models create music compositions from text prompts?**
+**How do models learn to mimic a specific artist’s style?**
+**Can AI create music using text-to-speech technologies?**
+**What role does unsupervised learning play in generating music?**
+**How do these models learn to tell jokes from user input?**
+**Can generative models create both text and images simultaneously?**
+**How can models generate images and text from one image?**
+**How does regression differ from classification in supervised learning?**
+**What are some real-world examples of clustering in action?**
+**How do models predict travel times using historical traffic data?**
+**How can a model generate both an image and text?**
+**Can generative AI combine multiple audio and video inputs together?**
+**Can models mimic specific musicians like a cover band?**
+**How does unsupervised training help models learn artistic patterns?**
+**Can generative models create both lyrics and melodies simultaneously?**
+**How can AI comedians learn to imitate human speech patterns?**
+**Can models use unsupervised learning to mimic specific painting styles?**
+**How does the model identify patterns to create original jokes?**
+**How do models learn musical patterns without being given answers?**
+**Can a model create music and text at the same time?**
+**How does generative AI compare to a cover band’s process?**
+**How do models learn to imitate specific speaking styles?**
+**Can AI explain the logic behind the jokes it generates?**
+**How does reinforcement learning help refine creative outputs like jokes?**
+**How can a model generate an image and text simultaneously?**
+**What are common examples of image-to-image and text tasks?**
+**How does mixed-input data differ from simple text-to-image models?**
+**What kind of data can generate text from images?**
+**Can models generate both an image and text simultaneously?**
+**How does pattern learning enable multiple output types?**
+**How does supervised learning help predict future house prices?**
+**What are common real-world examples of regression models?**
+**How do classification models predict if email is spam?**
+**How does a model’s regression differ from its classification?**
+**Can clustering reveal hidden insights in business customer data?**
+**How do models define seasons using just temperature data?**
+**What data helps a model predict future house prices?**
+**How does regression differ from classification in machine learning?**
+**Can supervised learning be used for weather forecasting?**
+**How can a model learn to summarize articles?**
+**Can generative AI create programming code from text?**
+**How do mixed inputs help refine ecommerce photos?**
+**How do models use mixed inputs to generate new images?**
+**Can generative AI take audio and create video outputs?**
+**How are models trained to summarize articles using supervised learning?**
+**How can generative AI create text and image combinations?**
+**What other inputs can models use to generate video?**
+**Can generative models produce mixed outputs from a single input?**
+**How does the model transform text and images into video?**
+**Can generative AI produce audio from text and images?**
+**What other tasks use supervised refinement in generative AI?**
+**Can AI combine images and text to create videos?**
+**How does generative AI use text-to-code to assist programmers?**
+**What other specific tasks can reinforcement learning refine for businesses?**
+**What is the difference between supervised and reinforcement learning for refinement?**
+**How do rewards and penalties help robots learn to walk around?**
+**What is the relationship between game strategies and model policies?**
+**What are some real-world examples of text-to-code models?**
+**Could reinforcement learning help a model summarize articles better?**
+**Can reinforcement learning help robots learn to walk?**
+**How are rewards used to help AI summarize articles?**
+**How does reinforcement learning help a model summarize articles?**
+**Can reinforcement learning improve the quality of generated images?**
+**Can generative AI combine multiple inputs to create video?**
+**How do text-to-code models learn specific programming syntax?**
+**How do rewards and penalties help robots learn to walk?**
+**How are rewards used to train reinforcement learning models?**
+**What are the real-world applications of regression and classification models?**
+**How do generative models learn to identify patterns in paintings?**
+**What is the difference between mimicking data and creating content?**
+**What kind of data helps models explain how to perform tasks?**
+**How do artists use generative AI to study painting styles?**
+**Can these models learn to create original sculptures or 3D art?**
+**How does training an AI artist compare to training a comedian?**
+**What kind of data can generate a video as output?**
+**What defines the best strategy in reinforcement learning?**
+**What are the specific steps in text-to-video generation?**
+**How does the training process for generative models differ from regression?**
+**What role do mortgage rates play in house price predictions?**
+**How do human labels help organize results from unsupervised models?**
+**How do interest rates and mortgage costs affect price predictions?**
+**What are the limitations of using unsupervised learning for clustering?**
+**How do models transform text into spoken speech?**
+**How do generative models learn to explain tasks to users?**
+**What is the difference between rewards and policies in learning?**
+**What are the limitations of generating code from text?**
+**What are the challenges of generating video from various data?**
+**How does deep learning enable models to synthesize complex media?**
+**How do artists and cover bands relate to generative models?**
+**What are the limitations of unsupervised learning for coding tasks?**
+**Can you explain the difference between mimicking and copying data?**
+**How does supervised learning use old exam keys to learn?**
+**How do property tax rates impact numeric real estate predictions?**
+**How do construction costs influence future home price predictions?**
+**How do models predict travel times using smartphone sensors?**
+**What are the common numeric inputs for regression models?**
+**Can text-to-speech models produce emotional or creative vocal performances?**
+**What training data is used to improve speech quality?**
+**How does zip code data influence a property value model?**
+**Can machine learning models predict future construction costs?**
+**Can traffic sensors and smartphones also be used for classification tasks?**
+**How are audio models further refined for specific tasks?**
+**Can speech models automatically improve low-quality audio recordings?**
+**How does number of bedrooms affect home price predictions?**
+**Can location data like zip code improve weather forecasting?**
+**What other numeric factors help models estimate property value?**
+**How do linear and logistic regression models differ in predictions?**
+**How can I use a confusion matrix to evaluate classification?**
+**How do classification thresholds turn probabilities into categories?**
+**How does the sigmoid function transform linear outputs?**
+**What are the trade-offs between precision and recall?**
+**How do epochs relate to the learning rate during training?**
+**What are the benefits of using mini-batch stochastic gradient descent?**
+**How does regularization help prevent models from overfitting?**
+**How does the classification threshold affect precision and recall metrics?**
+**When should I use the F1 score instead of accuracy?**
+**When should I prioritize the F1 score over accuracy?**
+**How do ROC curves help in evaluating models across all thresholds?**
+**What are the trade-offs between precision and recall?**
+**How does the classification threshold affect precision and recall metrics?**
+**How do costs of misclassification influence our threshold choice?**
+**How do ROC and AUC help evaluate classification thresholds?**
+**What is prediction bias and how can I detect it?**
+**How is multi-class classification different from simple binary classification?**
+**What are the common causes of prediction bias in models?**
+**How do ROC curves evaluate quality across all thresholds?**
+**What are the risks of using a high learning rate?**
+**What is prediction bias and how do I calculate it?**
+**How does multi-class classification work for non-binary problems?**
+**How does too much regularization create prediction bias?**
+**What are common causes of model overfitting?**
+**What is the difference between L1 and L2 regularization?**
+**How do AUC values help compare two different classification models?**
+**What happens to the ROC curve when using random guesses?**
+**How does imbalanced data affect the choice of evaluation metrics?**
+**What does an AUC of 1.0 tell us about model performance?**
+**How does imbalanced data affect the usefulness of ROC curves?**
+**Why is AUC a reliable way to compare models?**
+**How do AUC scores differ between balanced and imbalanced datasets?**
+**What does an AUC of 0.5 indicate about model performance?**
+**Which ROC point is best when costs of errors are equal?**
+**How do you identify prediction bias in your model?**
+**What causes prediction bias and how can it be fixed?**
+**How can prediction bias reveal problems with a model?**
+**How can regularization cause prediction bias in my model?**
+**What steps should I take if I detect high bias?**
+**Does biased data sampling lead to skewed model predictions?**
+**How can I check if my model has prediction bias?**
+**Does biased sampling during training always cause prediction bias?**
+**How can prediction bias reveal issues in training data?**
+**How can regularization lead to a more biased model?**
+**When is zero prediction bias still considered a problem?**
+**How do biased sampling and noise create prediction bias?**
+**Can regularization be adjusted to fix identified prediction bias?**
+**What are the common pitfalls in calculating prediction bias?**
+**How can biased sampling specifically lead to prediction bias?**
+**What steps help fix a model with high prediction bias?**
+**How do you calculate prediction bias to check model health?**
+**Why does too-strong regularization cause the model to be biased?**
+**Can noisy data or biased sampling trigger prediction bias errors?**
+**How do you detect and interpret prediction bias in models?**
+**How can biased sampling in datasets lead to model errors?**
+**How can biased sampling cause prediction bias in my model?**
+**How can I choose between binary and multi-class classification?**
+**How is binary classification expanded for multi-class problems?**
+**How do One-vs-Rest strategies handle many categories?**
+**What makes a problem multi-label rather than multi-class?**
+**How is binary classification extended to multi-class problems?**
+**How do One-vs-Rest and multi-label classification differ in practice?**
+**Could you provide more examples of non-binary classification problems?**
+**How do you treat multi-class problems as binary decisions?**
+**What are the differences between multi-class and multi-label classification?**
+**Can a handwriting classifier be handled using binary classification logic?**
+**Can you explain the difference between multi-class and multi-label classification?**
+**How does a model decide which class is the winner?**
+**How do features with no causal relationship impact model performance?**
+**What are common strategies for handling imbalanced datasets?**
+**How can I improve a model that has an AUC of 1.0?**
+**When is an AUC of 0.5 better than no model?**
+**How do I choose between threshold points A, B, and C?**
+**What is the 100% ranking probability of perfect models?**
+**How do balanced datasets improve AUC comparison reliability?**
+**Can AUC help evaluate multi-class classification model performance?**
+**How do ROC and AUC help evaluate threshold settings?**
+**How do you choose a threshold using a ROC curve?**
+**When should I use Precision-Recall curves instead of ROC?**
+**What tools evaluate a model’s quality across all possible thresholds?**
+**How do Precision-Recall curves help when data is imbalanced?**
+**How do Precision-Recall curves help with imbalanced datasets?**
+**How does Log Loss differ from Squared Loss in training?**
+**How do regularization and log loss differ in model training?**
+**How do weights and bias function in multiple feature models?**
+**How do weights and bias differ in linear regression?**
+**How do you define weights and bias in linear models?**
+**What is the difference between prediction bias and model weights?**
+**Can you explain the difference between weights and biases?**
+**What is the difference between model parameters and hyperparameters?**
+**How does insufficient feature data contribute to model bias?**
+**Does insufficient feature data always lead to higher prediction bias?**
+**How do insufficient features lead to significant prediction bias?**
+**Can insufficient features cause both high bias and loss?**
+**How do insufficient features contribute to high model bias?**
+**How do I determine if my input features are insufficient?**
+**Does insufficient feature selection always lead to high prediction bias?**
+**Does adding more features always reduce prediction bias?**
+**How does insufficient data diversity contribute to model bias?**
+**How does a lack of feature diversity create biased predictions?**
+**How does insufficient feature selection contribute to model bias?**
+**How can insufficient features specifically cause prediction bias to occur?**
+**How do insufficient features contribute to high prediction bias?**
+**Can adding more features reduce high prediction bias?**
+**How do practitioners select features with the most predictive power?**
+**How do bugs in the training pipeline affect prediction bias?**
+**How do you check for bugs in the training pipeline?**
+**How does a model training pipeline bug create prediction bias?**
+**How do I check my model’s pipeline for bugs?**
+**How can you tell if your training pipeline has bugs?**
+**How do bugs in training pipelines affect model bias?**
+**Can pipeline bugs be detected through other evaluation metrics?**
+**How can I fix prediction bias caused by pipeline bugs?**
+**What are some effective ways to reduce noise in data?**
+**How can I identify if my training data has noise?**
+**Why does too much regularization make my model oversimplified?**
+**How can regularization be adjusted to fix model bias?**
+**How can regularization be adjusted to reduce prediction bias?**
+**What are the trade-offs when reducing regularization strength?**
+**Does zero prediction bias guarantee my model is performing well?**
+**Does zero prediction bias guarantee the model is perfect?**
+**Can zero prediction bias still mean the model is bad?**
+**What other issues can exist when prediction bias is zero?**
+**Can zero prediction bias hide poor individual classifications?**
+**Does zero prediction bias mean my model is perfect?**
+**Can a model have zero bias but still perform poorly?**
+**Why does a model with zero bias still have problems?**
+**How does biased sampling impact a weather model’s accuracy?**
+**How does biased sampling in weather data impact future predictions?**
+**How does weather data illustrate the impact of biased sampling?**
+**How do one-vs-rest and sequential splitting strategies differ in practice?**
+**What is the process for reclassifying examples in multi-class?**
+**Can a handwriting classifier identify multiple digits at once?**
+**What happens when an example belongs to multiple classes?**
+**How do one-vs-rest classifiers differ from standard multi-class models?**
+**How does multi-label classification change the model’s output structure?**
+**How do One-vs-Rest and One-vs-One classification strategies differ?**
+**How do you choose thresholds for multi-class classification models?**
+**How does multi-label classification handle non-exclusive categories?**
+**How do one-vs-rest strategies compare to other multi-class methods?**
+**How do One-vs-Rest strategies compare to sequential splitting techniques?**
+**How does sequential binary splitting work for three classes?**
+**Can a multi-class model use different classification thresholds?**
+**Can a model be both multi-class and imbalanced?**
+**What real-world tasks require multi-label instead of multi-class classification?**
+**What real-world tasks use multi-class classification models?**
+**How do you handle photos with both cats and dogs?**
+**What are some real-world examples of multi-label classification tasks?**
+**What are common real-world examples of multi-class problems?**
+**What are some real-world examples of multi-label tasks?**
+**What are the key differences between supervised, unsupervised, and reinforcement learning?**
+**How does feature engineering like normalization or binning improve model performance?**
+**How do exploration functions balance rewards in reinforcement learning?**
+**What are the specific advantages of using model-based RL?**
+**Can reinforcement learning handle very large state-action spaces?**
+**How does a model’s complexity lead to overfitting?**
+**What is the benefit of feature crosses for linear models?**
+**Why would I choose embeddings over one-hot encoding for data?**
+**How do k-means and k-medoids differ in handling outliers?**
+**Which clustering methods are best for identifying arbitrary-shaped clusters?**
+**What are the scalability challenges for large-scale hierarchical clustering?**
+**How do model-based and model-free reinforcement learning differ?**
+**What are the advantages of using TD-Q learning?**
+**How can genetic algorithms evolve agents in active learning?**
+**How does Adaptive Dynamic Programming speed up convergence in RL?**
+**Why do model-based methods struggle with large state spaces?**
+**Can you explain the trade-off between exploration and exploitation?**
+**How does function approximation help models generalize?**
+**How do genetic algorithms evolve optimal agent policies?**
+**How does the exploration function prevent getting stuck in local optima?**
+**Can you explain how model-based RL handles large state spaces?**
+**What are the specific advantages of ADP over model-free methods?**
+**How do you define the number of categories for high-dimensional features?**
+**Can linear models handle nonlinearities without using feature crosses?**
+**What are the risks of crossing two sparse features during engineering?**
+**How does the hashing trick compare to embeddings for dimensions?**
+**Can you explain the difference between direct and proxy labels?**
+**What are the specific advantages of using a validation set?**
+**How do k-modes and k-prototypes expand the k-means algorithm?**
+**What is the computational cost of the k-medoids PAM algorithm?**
+**What are the advantages of using Q-values in active learning?**
+**How do exploration functions prevent an agent from settling for local optima?**
+**How do exploration functions impact the speed of agent learning?**
+**How do exploration functions impact long-term policy optimization in RL?**
+**How does the exploration function determine the optimal wackiness level?**
+**How does the exploration function calculate its optimistic rewards?**
+**How does the exploration threshold Ne affect learning in practice?**
+**Can exploration functions be customized for specific reinforcement environments?**
+**How do model-based and model-free reinforcement learning differ?**
+**What is the trade-off between model-based and model-free RL efficiency?**
+**Why do model-based methods struggle with large state spaces?**
+**Can you explain how model-based RL handles large state spaces?**
+**Can prioritized-sweeping make model-based RL tractable for larger spaces?**
+**Can model-based RL handle high-dimensional categorical features effectively?**
+**Can reinforcement learning handle very large state-action spaces?**
+**How do model-free methods handle large state spaces without models?**
+**How can function approximation help scale RL to larger state spaces?**
+**How does prioritized-sweeping improve the scalability of model-based RL?**
+**What is prioritized-sweeping and how does it optimize ADP performance?**
+**How does Adaptive Dynamic Programming speed up convergence in RL?**
+**What are the specific advantages of ADP over model-free methods?**
+**How does Adaptive Dynamic Programming compare to prioritized-sweeping?**
+**What are the advantages of using TD-Q learning?**
+**How do model-free RL methods like Q-learning derive policies?**
+**What are the trade-offs of using model-free TD learning?**
+**What is the impact of a learning rate on TD convergence?**
+**How can genetic algorithms evolve agents in active learning?**
+**How do genetic algorithms evolve optimal agent policies?**
+**How do genetic algorithms differ from traditional RL exploration?**
+**Can genetic algorithms successfully handle continuous state spaces in RL?**
+**How do genetic algorithms search for optimal policies in RL?**
+**How do genetic algorithms differ from traditional reinforcement learning methods?**
+**How can cross-over and mutation improve an agent’s policy?**
+**Can you explain the difference between direct and proxy labels?**
+**When should I use proxy labels instead of direct labels?**
+**What are the main risks of using proxy labels?**
+**What is the benefit of feature crosses for linear models?**
+**Can linear models handle nonlinearities without using feature crosses?**
+**What are the trade-offs of using high-dimensional feature crosses?**
+**Why would a linear model need feature crosses to handle nonlinearities?**
+**How do feature crosses help linear models handle nonlinear data?**
+**How can developers effectively handle outliers in sparse feature crosses?**
+**Why would I choose embeddings over one-hot encoding for data?**
+**How does the hashing trick compare to embeddings for dimensions?**
+**How do embeddings lower latency compared to one-hot encoding?**
+**How does feature engineering like normalization or binning improve model performance?**
+**How do binning and normalization improve model learning performance?**
+**How does normalization differ from binning for numerical features?**
+**What is the impact of z-scores on model training?**
+**How does a model’s complexity lead to overfitting?**
+**Why do models prioritize minimizing both loss and complexity?**
+**What are the risks of using complex models in training?**
+**How can regularization simplify a model and prevent overfitting?**
+**How do k-means and k-medoids differ in handling outliers?**
+**How do I detect and handle outliers in my dataset?**
+**What are some common ways to automate outlier detection?**
+**Why do extreme outliers sometimes help predict labels accurately?**
+**What are the specific advantages of using a validation set?**
+**What are the key differences between supervised, unsupervised, and reinforcement learning?**
+**How do exploration functions balance rewards in reinforcement learning?**
+**What are the specific advantages of using model-based RL?**
+**Which clustering methods are best for identifying arbitrary-shaped clusters?**
+**What are the scalability challenges for large-scale hierarchical clustering?**
+**How do k-modes and k-prototypes expand the k-means algorithm?**
+**What is the computational cost of the k-medoids PAM algorithm?**
+**Can you explain why k-means requires specifying k in advance?**
+**How do grid-based clustering methods differ from density-based ones?**
+**How do you define the number of categories for high-dimensional features?**
+**What are the risks of crossing two sparse features during engineering?**
+**How can data visualization identify anomalies and hidden patterns?**
+**How do I decide between deleting or imputing data?**
+**How can human bias impact the reliability of categorical data?**
+**Are there hybrid approaches combining model-based and model-free RL?**
+**How do Q-values differ from traditional state utility estimates?**
+**What are the limitations of using binary strings for agents?**
+**How do polynomial transforms help linear models solve nonlinear problems?**
+**What are the trade-offs of using optimistic rewards in exploration?**
+**How do reward-to-go calculations impact the learning of utility?**
+**How do exploration functions balance immediate rewards with long-term learning?**
+**How do you calculate Ne for an unknown environment?**
+**Can exploration functions be used in model-free methods?**
+**Can exploration functions improve sample efficiency in sparse reward environments?**
+**What is ‘optimism in the face of uncertainty’ in RL?**
+**What is the computational cost of ADP for large spaces?**
+**How does function approximation differ from tabular reinforcement learning methods?**
+**How does function approximation solve the problem of large spaces?**
+**How does function approximation solve the problem of large spaces?**
+**How do function approximation techniques improve agent scalability?**
+**How do function approximation techniques replace tabular state representations?**
+**How does function approximation solve RL scalability for large spaces?**
+**Could you compare the sample efficiency of model-free versus model-based?**
+**Why do model-based methods converge faster than model-free ones?**
+**How do model-based and model-free RL handle large state spaces?**
+**How do learning rates affect model stability in training?**
+**Can genetic algorithms solve environments where rewards are extremely sparse?**
+**Can genetic algorithms optimize policies without learning transition models?**
+**Why must machine learning models convert strings to floating-point values?**
+**How does domain knowledge improve the accuracy of feature crosses?**
+**What are the advantages of using neural networks for feature discovery?**
+**Could you explain how polynomial transforms handle non-linear data?**
+**How do polynomial transforms enable linear models to handle nonlinearity?**
+**How do polynomial transforms enable linear models to handle nonlinearity?**
+**How do polynomial transforms differ from standard feature crosses?**
+**What are the risks of using Cartesian products in models?**
+**How does domain knowledge help in selecting effective feature crosses?**
+**How do polynomial transforms enable linear models to handle nonlinearities?**
+**How do polynomial transforms impact linear model complexity and overfitting?**
+**Can feature crosses improve a model’s ability to learn feature interactions?**
+**How do embeddings help model-based RL handle high-dimensional features?**
+**How do embeddings solve high-dimensional categorical feature issues?**
+**How can embeddings improve training for high-dimensional categorical features?**
+**How do embeddings solve the dimensionality problem in categorical data?**
+**How does the hashing trick manage high-dimensional categorical features?**
+**What is the computational cost difference between hashing and embeddings?**
+**What is the role of hashing in dimensionality reduction?**
+**How does the hashing trick reduce feature vector dimensions?**
+**How do OOV buckets manage memory for rare categories?**
+**How can OOV buckets manage outliers in categorical data?**
+**How do embeddings reduce dimensions for high-dimensional categorical features?**
+**How do embeddings reduce dimensions for high-dimensional categorical features?**
+**How does the Ne threshold impact the agent’s convergence speed?**
+**How does Ne influence the agent’s transition to exploitation?**
+**How do k-modes and k-prototypes differ in handling mixed data?**
+**How do k-modes and k-prototypes differ in handling mixed data?**
+**What is the mode in a k-modes cluster centroid?**
+**How is dissimilarity measured for categorical objects in k-modes?**
+**How do CLARA and CLARANS improve on PAM’s efficiency?**
+**Why does k-medoids handle noisy data better than k-means?**
+**How do hierarchical clustering methods differ from partitioning methods?**
+**How can grid-based methods improve clustering efficiency?**
+**How does WaveCluster utilize wavelet transforms for noise removal?**
+**How does a model recognize hidden patterns in high-dimensional data?**
+**How do self-organizing feature maps compare to traditional clustering algorithms?**
+**How does k-modes handle categorical data differently than k-means?**
+**What is the impact of imbalanced datasets on RL training?**
+**When should I use mean versus median for data imputation?**
+**When should I use mean versus median for data imputation?**
+**How do I calculate Z-scores for my numerical data?**
+**How does clipping differ from deleting legitimate outlier data points?**
+**How does Z-score normalization differ from min-max scaling?**
+**How does Z-score normalization differ from min-max scaling?**
+**What is the impact of Z-score normalization on outlier detection?**
+**How does mean absolute deviation increase z-score robustness?**
+**How do outliers affect distance-based clustering accuracy?**
+**When is the Jaccard coefficient preferred over simple matching?**
+**How can I decide between deleting or imputing missing values?**
+**What are the key differences between training, validation, and test sets?**
+**How do Q-learning algorithms calculate the optimal agent policy?**
+**How do Q-learning algorithms calculate the optimal agent policy?**
+**How do Q-learning updates use the next state’s maximum value?**
+**Why is Q-learning considered model-free versus model-based approaches?**
+**What defines an “optimal” policy in reinforcement learning?**
+**How does Adaptive Dynamic Programming handle unknown environments?**
+**How does the exploration function balance wacky versus greedy behavior?**
+**How does the exploration function adapt to changing environments?**
+**What defines the optimistic estimate of rewards in reinforcement learning?**
+**What are the limitations of using optimistic reward estimates?**
+**How do you define the threshold Ne for exploration?**
+**How does the exploration function prevent agents from getting stuck?**
+**How does prioritized sweeping improve model efficiency in large spaces?**
+**What are the key trade-offs between model-based and model-free RL?**
+**How does the learning rate affect convergence in TD learning?**
+**How do genetic algorithms differ from standard RL learning methods?**
+**How do fitness functions measure an individual’s success?**
+**How do mutation and cross-over drive genetic algorithm evolution?**
+**How does the discount factor gamma affect long-term rewards?**
+**Why would a machine learning model require a proxy label?**
+**How do human errors and bias affect categorical data reliability?**
+**What defines the optimal balance between loss and complexity?**
+**What are the computational limits of tabular RL methods?**
+**Can prioritized sweeping be used with model-free methods?**
+**How do you choose the priority for states in sweeping?**
+**How do crossover and mutation differ in their search roles?**
+**What are the computational costs of crossing high-dimensional sparse features?**
+**How does optimistic reward estimation impact initial agent exploration?**
+**What is the difference between gold labels and silver labels?**
+**How can inter-rater agreement help measure data variance in labeling?**
+**Why is data visualization considered a continuous check throughout the pipeline?**
+**How does cross-validation help in assessing model generalization quality?**
