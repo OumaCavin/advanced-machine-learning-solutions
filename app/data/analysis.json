@@ -1,0 +1,1269 @@
+{
+  "generatedOn": "2026-12-30",
+  "meta": {
+    "programme": "MSc Public Health Data Science",
+    "name": "Cavin Otieno Ouma",
+    "registrationNumber": "SDS6/46982/2024",
+    "courseUnit": "SDS 6217 Advanced Machine Learning",
+    "institution": "University of Nairobi, Department of Mathematics",
+    "author": "Cavin Otieno Ouma",
+    "email": "cavin.otieno012@gmail.com"
+  },
+  "stats": {
+    "questionMarkCount": 530,
+    "questionCount": 508,
+    "answerCount": 484,
+    "uniqueCount": 435,
+    "duplicateCount": 37,
+    "nearDuplicateCount": 36,
+    "clusterCount": 66,
+    "linkedAnswerCount": 484,
+    "themeCount": 12,
+    "paragraphCount": 3309,
+    "tableCount": 4,
+    "answerWordCount": 89048,
+    "answeredCount": 455,
+    "unansweredCount": 29
+  },
+  "thresholds": {
+    "cosine": 0.7,
+    "sequence": 0.86
+  },
+  "themes": [
+    {
+      "key": "reinforcement",
+      "label": "Reinforcement Learning and Control",
+      "description": "Policies, Q-learning, exploration-exploitation and planning.",
+      "count": 110,
+      "unique": 88,
+      "duplicate": 14,
+      "near_duplicate": 8
+    },
+    {
+      "key": "generative",
+      "label": "Generative AI and Multimodal Learning",
+      "description": "Text, image, audio and video generation with foundation models.",
+      "count": 74,
+      "unique": 68,
+      "duplicate": 0,
+      "near_duplicate": 6
+    },
+    {
+      "key": "bias-fairness",
+      "label": "Bias, Variance and Fairness",
+      "description": "Prediction bias, variance and fairness concerns.",
+      "count": 62,
+      "unique": 53,
+      "duplicate": 0,
+      "near_duplicate": 9
+    },
+    {
+      "key": "data-prep",
+      "label": "Data Preparation and Quality",
+      "description": "Missing values, outliers, sampling, encoding and feature engineering.",
+      "count": 56,
+      "unique": 46,
+      "duplicate": 8,
+      "near_duplicate": 2
+    },
+    {
+      "key": "evaluation",
+      "label": "Model Evaluation and Metrics",
+      "description": "ROC, AUC, precision, recall, F1 and cost-sensitive evaluation.",
+      "count": 53,
+      "unique": 46,
+      "duplicate": 3,
+      "near_duplicate": 4
+    },
+    {
+      "key": "classification",
+      "label": "Classification and Decision Boundaries",
+      "description": "Binary, multiclass and multi-label classification with imbalance.",
+      "count": 46,
+      "unique": 41,
+      "duplicate": 0,
+      "near_duplicate": 5
+    },
+    {
+      "key": "regression",
+      "label": "Supervised Learning and Regression",
+      "description": "Linear regression, model fitting and continuous prediction.",
+      "count": 37,
+      "unique": 32,
+      "duplicate": 3,
+      "near_duplicate": 2
+    },
+    {
+      "key": "clustering",
+      "label": "Unsupervised Learning and Clustering",
+      "description": "k-means, k-medoids, hierarchical and density-based clustering.",
+      "count": 27,
+      "unique": 21,
+      "duplicate": 6,
+      "near_duplicate": 0
+    },
+    {
+      "key": "deep-learning",
+      "label": "Neural Networks and Representation Learning",
+      "description": "Perceptrons, activations, embeddings and regularisation.",
+      "count": 22,
+      "unique": 20,
+      "duplicate": 2,
+      "near_duplicate": 0
+    },
+    {
+      "key": "ml-paradigms",
+      "label": "ML Paradigms and Problem Framing",
+      "description": "Foundations of supervised, unsupervised and reinforcement learning.",
+      "count": 14,
+      "unique": 13,
+      "duplicate": 1,
+      "near_duplicate": 0
+    },
+    {
+      "key": "problem-solving",
+      "label": "Applied Problem Solving and Case Studies",
+      "description": "Scenario-based questions spanning healthcare and industry domains.",
+      "count": 4,
+      "unique": 4,
+      "duplicate": 0,
+      "near_duplicate": 0
+    },
+    {
+      "key": "mlops",
+      "label": "Model Deployment and Lifecycle",
+      "description": "Training pipelines, reproducibility, monitoring and deployment.",
+      "count": 3,
+      "unique": 3,
+      "duplicate": 0,
+      "near_duplicate": 0
+    }
+  ],
+  "groups": [
+    {
+      "groupId": 3,
+      "canonicalId": 3,
+      "canonicalText": "How does generative AI use text inputs to create code?",
+      "members": [
+        3,
+        59
+      ],
+      "exactMembers": [],
+      "nearMembers": [
+        59
+      ],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 8,
+      "canonicalId": 8,
+      "canonicalText": "How can reinforcement learning help robots learn to walk?",
+      "members": [
+        8,
+        78
+      ],
+      "exactMembers": [
+        78
+      ],
+      "nearMembers": [],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 13,
+      "canonicalId": 13,
+      "canonicalText": "How can models combine text and images to generate videos?",
+      "members": [
+        13,
+        70
+      ],
+      "exactMembers": [],
+      "nearMembers": [
+        70
+      ],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 26,
+      "canonicalId": 26,
+      "canonicalText": "How does regression differ from classification in supervised learning?",
+      "members": [
+        26,
+        56
+      ],
+      "exactMembers": [],
+      "nearMembers": [
+        56
+      ],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 29,
+      "canonicalId": 29,
+      "canonicalText": "How can a model generate both an image and text?",
+      "members": [
+        29,
+        43,
+        47
+      ],
+      "exactMembers": [],
+      "nearMembers": [
+        43,
+        47
+      ],
+      "maxSimilarity": 1.0,
+      "size": 3
+    },
+    {
+      "groupId": 30,
+      "canonicalId": 30,
+      "canonicalText": "Can generative AI combine multiple audio and video inputs together?",
+      "members": [
+        30,
+        82
+      ],
+      "exactMembers": [],
+      "nearMembers": [
+        82
+      ],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 47,
+      "canonicalId": 49,
+      "canonicalText": "How does supervised learning help predict future house prices?",
+      "members": [
+        49,
+        55
+      ],
+      "exactMembers": [],
+      "nearMembers": [
+        55
+      ],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 68,
+      "canonicalId": 74,
+      "canonicalText": "How do rewards and penalties help robots learn to walk around?",
+      "members": [
+        74,
+        84
+      ],
+      "exactMembers": [],
+      "nearMembers": [
+        84
+      ],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 71,
+      "canonicalId": 77,
+      "canonicalText": "Could reinforcement learning help a model summarize articles better?",
+      "members": [
+        77,
+        80
+      ],
+      "exactMembers": [],
+      "nearMembers": [
+        80
+      ],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 129,
+      "canonicalId": 139,
+      "canonicalText": "What are the trade-offs between precision and recall?",
+      "members": [
+        139,
+        147
+      ],
+      "exactMembers": [
+        147
+      ],
+      "nearMembers": [],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 133,
+      "canonicalId": 143,
+      "canonicalText": "How does the classification threshold affect precision and recall metrics?",
+      "members": [
+        143,
+        148
+      ],
+      "exactMembers": [
+        148
+      ],
+      "nearMembers": [],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 134,
+      "canonicalId": 144,
+      "canonicalText": "When should I use the F1 score instead of accuracy?",
+      "members": [
+        144,
+        145
+      ],
+      "exactMembers": [],
+      "nearMembers": [
+        145
+      ],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 135,
+      "canonicalId": 146,
+      "canonicalText": "How do ROC curves help in evaluating models across all thresholds?",
+      "members": [
+        146,
+        154
+      ],
+      "exactMembers": [],
+      "nearMembers": [
+        154
+      ],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 159,
+      "canonicalId": 173,
+      "canonicalText": "How can regularization cause prediction bias in my model?",
+      "members": [
+        173,
+        191
+      ],
+      "exactMembers": [],
+      "nearMembers": [
+        191
+      ],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 168,
+      "canonicalId": 182,
+      "canonicalText": "Can regularization be adjusted to fix identified prediction bias?",
+      "members": [
+        182,
+        252
+      ],
+      "exactMembers": [],
+      "nearMembers": [
+        252
+      ],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 178,
+      "canonicalId": 193,
+      "canonicalText": "How is binary classification expanded for multi-class problems?",
+      "members": [
+        193,
+        196
+      ],
+      "exactMembers": [],
+      "nearMembers": [
+        196
+      ],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 184,
+      "canonicalId": 200,
+      "canonicalText": "What are the differences between multi-class and multi-label classification?",
+      "members": [
+        200,
+        202
+      ],
+      "exactMembers": [],
+      "nearMembers": [
+        202
+      ],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 199,
+      "canonicalId": 216,
+      "canonicalText": "How do Precision-Recall curves help when data is imbalanced?",
+      "members": [
+        216,
+        217
+      ],
+      "exactMembers": [],
+      "nearMembers": [
+        217
+      ],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 200,
+      "canonicalId": 218,
+      "canonicalText": "How does Log Loss differ from Squared Loss in training?",
+      "members": [
+        218,
+        219
+      ],
+      "exactMembers": [],
+      "nearMembers": [
+        219
+      ],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 207,
+      "canonicalId": 226,
+      "canonicalText": "How does insufficient feature data contribute to model bias?",
+      "members": [
+        226,
+        230,
+        234,
+        236
+      ],
+      "exactMembers": [],
+      "nearMembers": [
+        230,
+        234,
+        236
+      ],
+      "maxSimilarity": 1.0,
+      "size": 4
+    },
+    {
+      "groupId": 208,
+      "canonicalId": 227,
+      "canonicalText": "Does insufficient feature data always lead to higher prediction bias?",
+      "members": [
+        227,
+        232
+      ],
+      "exactMembers": [],
+      "nearMembers": [
+        232
+      ],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 212,
+      "canonicalId": 233,
+      "canonicalText": "Does adding more features always reduce prediction bias?",
+      "members": [
+        233,
+        239
+      ],
+      "exactMembers": [],
+      "nearMembers": [
+        239
+      ],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 231,
+      "canonicalId": 256,
+      "canonicalText": "Does zero prediction bias guarantee the model is perfect?",
+      "members": [
+        256,
+        260
+      ],
+      "exactMembers": [],
+      "nearMembers": [
+        260
+      ],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 240,
+      "canonicalId": 266,
+      "canonicalText": "How do one-vs-rest and sequential splitting strategies differ in practice?",
+      "members": [
+        266,
+        276
+      ],
+      "exactMembers": [],
+      "nearMembers": [
+        276
+      ],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 256,
+      "canonicalId": 283,
+      "canonicalText": "What are some real-world examples of multi-label classification tasks?",
+      "members": [
+        283,
+        285
+      ],
+      "exactMembers": [],
+      "nearMembers": [
+        285
+      ],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 272,
+      "canonicalId": 300,
+      "canonicalText": "What are the key differences between supervised, unsupervised, and reinforcement learning?",
+      "members": [
+        300,
+        388
+      ],
+      "exactMembers": [
+        388
+      ],
+      "nearMembers": [],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 273,
+      "canonicalId": 301,
+      "canonicalText": "How does feature engineering like normalization or binning improve model performance?",
+      "members": [
+        301,
+        375,
+        376
+      ],
+      "exactMembers": [
+        375
+      ],
+      "nearMembers": [
+        376
+      ],
+      "maxSimilarity": 1.0,
+      "size": 3
+    },
+    {
+      "groupId": 274,
+      "canonicalId": 302,
+      "canonicalText": "How do exploration functions balance rewards in reinforcement learning?",
+      "members": [
+        302,
+        389
+      ],
+      "exactMembers": [
+        389
+      ],
+      "nearMembers": [],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 275,
+      "canonicalId": 303,
+      "canonicalText": "What are the specific advantages of using model-based RL?",
+      "members": [
+        303,
+        390
+      ],
+      "exactMembers": [
+        390
+      ],
+      "nearMembers": [],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 276,
+      "canonicalId": 304,
+      "canonicalText": "Can reinforcement learning handle very large state-action spaces?",
+      "members": [
+        304,
+        344
+      ],
+      "exactMembers": [
+        344
+      ],
+      "nearMembers": [],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 277,
+      "canonicalId": 305,
+      "canonicalText": "How does a model’s complexity lead to overfitting?",
+      "members": [
+        305,
+        379
+      ],
+      "exactMembers": [
+        379
+      ],
+      "nearMembers": [],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 278,
+      "canonicalId": 306,
+      "canonicalText": "What is the benefit of feature crosses for linear models?",
+      "members": [
+        306,
+        366
+      ],
+      "exactMembers": [
+        366
+      ],
+      "nearMembers": [],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 279,
+      "canonicalId": 307,
+      "canonicalText": "Why would I choose embeddings over one-hot encoding for data?",
+      "members": [
+        307,
+        372
+      ],
+      "exactMembers": [
+        372
+      ],
+      "nearMembers": [],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 280,
+      "canonicalId": 308,
+      "canonicalText": "How do k-means and k-medoids differ in handling outliers?",
+      "members": [
+        308,
+        383
+      ],
+      "exactMembers": [
+        383
+      ],
+      "nearMembers": [],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 281,
+      "canonicalId": 309,
+      "canonicalText": "Which clustering methods are best for identifying arbitrary-shaped clusters?",
+      "members": [
+        309,
+        391
+      ],
+      "exactMembers": [
+        391
+      ],
+      "nearMembers": [],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 282,
+      "canonicalId": 310,
+      "canonicalText": "What are the scalability challenges for large-scale hierarchical clustering?",
+      "members": [
+        310,
+        392
+      ],
+      "exactMembers": [
+        392
+      ],
+      "nearMembers": [],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 283,
+      "canonicalId": 311,
+      "canonicalText": "How do model-based and model-free reinforcement learning differ?",
+      "members": [
+        311,
+        338
+      ],
+      "exactMembers": [
+        338
+      ],
+      "nearMembers": [],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 284,
+      "canonicalId": 312,
+      "canonicalText": "What are the advantages of using TD-Q learning?",
+      "members": [
+        312,
+        352
+      ],
+      "exactMembers": [
+        352
+      ],
+      "nearMembers": [],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 285,
+      "canonicalId": 313,
+      "canonicalText": "How can genetic algorithms evolve agents in active learning?",
+      "members": [
+        313,
+        356
+      ],
+      "exactMembers": [
+        356
+      ],
+      "nearMembers": [],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 286,
+      "canonicalId": 314,
+      "canonicalText": "How does Adaptive Dynamic Programming speed up convergence in RL?",
+      "members": [
+        314,
+        349
+      ],
+      "exactMembers": [
+        349
+      ],
+      "nearMembers": [],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 287,
+      "canonicalId": 315,
+      "canonicalText": "Why do model-based methods struggle with large state spaces?",
+      "members": [
+        315,
+        340
+      ],
+      "exactMembers": [
+        340
+      ],
+      "nearMembers": [],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 290,
+      "canonicalId": 318,
+      "canonicalText": "How do genetic algorithms evolve optimal agent policies?",
+      "members": [
+        318,
+        357
+      ],
+      "exactMembers": [
+        357
+      ],
+      "nearMembers": [],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 291,
+      "canonicalId": 319,
+      "canonicalText": "How does the exploration function prevent getting stuck in local optima?",
+      "members": [
+        319,
+        331,
+        488
+      ],
+      "exactMembers": [],
+      "nearMembers": [
+        331,
+        488
+      ],
+      "maxSimilarity": 1.0,
+      "size": 3
+    },
+    {
+      "groupId": 292,
+      "canonicalId": 320,
+      "canonicalText": "Can you explain how model-based RL handles large state spaces?",
+      "members": [
+        320,
+        341
+      ],
+      "exactMembers": [
+        341
+      ],
+      "nearMembers": [],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 293,
+      "canonicalId": 321,
+      "canonicalText": "What are the specific advantages of ADP over model-free methods?",
+      "members": [
+        321,
+        350
+      ],
+      "exactMembers": [
+        350
+      ],
+      "nearMembers": [],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 294,
+      "canonicalId": 322,
+      "canonicalText": "How do you define the number of categories for high-dimensional features?",
+      "members": [
+        322,
+        397
+      ],
+      "exactMembers": [
+        397
+      ],
+      "nearMembers": [],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 295,
+      "canonicalId": 323,
+      "canonicalText": "Can linear models handle nonlinearities without using feature crosses?",
+      "members": [
+        323,
+        367
+      ],
+      "exactMembers": [
+        367
+      ],
+      "nearMembers": [],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 296,
+      "canonicalId": 324,
+      "canonicalText": "What are the risks of crossing two sparse features during engineering?",
+      "members": [
+        324,
+        398
+      ],
+      "exactMembers": [
+        398
+      ],
+      "nearMembers": [],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 297,
+      "canonicalId": 325,
+      "canonicalText": "How does the hashing trick compare to embeddings for dimensions?",
+      "members": [
+        325,
+        373
+      ],
+      "exactMembers": [
+        373
+      ],
+      "nearMembers": [],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 298,
+      "canonicalId": 326,
+      "canonicalText": "Can you explain the difference between direct and proxy labels?",
+      "members": [
+        326,
+        363
+      ],
+      "exactMembers": [
+        363
+      ],
+      "nearMembers": [],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 299,
+      "canonicalId": 327,
+      "canonicalText": "What are the specific advantages of using a validation set?",
+      "members": [
+        327,
+        387
+      ],
+      "exactMembers": [
+        387
+      ],
+      "nearMembers": [],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 300,
+      "canonicalId": 328,
+      "canonicalText": "How do k-modes and k-prototypes expand the k-means algorithm?",
+      "members": [
+        328,
+        393
+      ],
+      "exactMembers": [
+        393
+      ],
+      "nearMembers": [],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 301,
+      "canonicalId": 329,
+      "canonicalText": "What is the computational cost of the k-medoids PAM algorithm?",
+      "members": [
+        329,
+        394
+      ],
+      "exactMembers": [
+        394
+      ],
+      "nearMembers": [],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 311,
+      "canonicalId": 343,
+      "canonicalText": "Can model-based RL handle high-dimensional categorical features effectively?",
+      "members": [
+        343,
+        438
+      ],
+      "exactMembers": [],
+      "nearMembers": [
+        438
+      ],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 312,
+      "canonicalId": 345,
+      "canonicalText": "How do model-free methods handle large state spaces without models?",
+      "members": [
+        345,
+        422
+      ],
+      "exactMembers": [],
+      "nearMembers": [
+        422
+      ],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 319,
+      "canonicalId": 355,
+      "canonicalText": "What is the impact of a learning rate on TD convergence?",
+      "members": [
+        355,
+        491
+      ],
+      "exactMembers": [],
+      "nearMembers": [
+        491
+      ],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 320,
+      "canonicalId": 358,
+      "canonicalText": "How do genetic algorithms differ from traditional RL exploration?",
+      "members": [
+        358,
+        361
+      ],
+      "exactMembers": [],
+      "nearMembers": [
+        361
+      ],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 342,
+      "canonicalId": 400,
+      "canonicalText": "How do I decide between deleting or imputing data?",
+      "members": [
+        400,
+        475
+      ],
+      "exactMembers": [],
+      "nearMembers": [
+        475
+      ],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 343,
+      "canonicalId": 401,
+      "canonicalText": "How can human bias impact the reliability of categorical data?",
+      "members": [
+        401,
+        497
+      ],
+      "exactMembers": [],
+      "nearMembers": [
+        497
+      ],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 357,
+      "canonicalId": 415,
+      "canonicalText": "How does function approximation solve the problem of large spaces?",
+      "members": [
+        415,
+        416,
+        419
+      ],
+      "exactMembers": [
+        416
+      ],
+      "nearMembers": [
+        419
+      ],
+      "maxSimilarity": 1.0,
+      "size": 3
+    },
+    {
+      "groupId": 369,
+      "canonicalId": 430,
+      "canonicalText": "How do polynomial transforms enable linear models to handle nonlinearity?",
+      "members": [
+        430,
+        431,
+        435
+      ],
+      "exactMembers": [
+        431
+      ],
+      "nearMembers": [
+        435
+      ],
+      "maxSimilarity": 1.0,
+      "size": 3
+    },
+    {
+      "groupId": 384,
+      "canonicalId": 448,
+      "canonicalText": "How do embeddings reduce dimensions for high-dimensional categorical features?",
+      "members": [
+        448,
+        449
+      ],
+      "exactMembers": [
+        449
+      ],
+      "nearMembers": [],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 387,
+      "canonicalId": 452,
+      "canonicalText": "How do k-modes and k-prototypes differ in handling mixed data?",
+      "members": [
+        452,
+        453
+      ],
+      "exactMembers": [
+        453
+      ],
+      "nearMembers": [],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 399,
+      "canonicalId": 465,
+      "canonicalText": "When should I use mean versus median for data imputation?",
+      "members": [
+        465,
+        466
+      ],
+      "exactMembers": [
+        466
+      ],
+      "nearMembers": [],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 402,
+      "canonicalId": 469,
+      "canonicalText": "How does Z-score normalization differ from min-max scaling?",
+      "members": [
+        469,
+        470
+      ],
+      "exactMembers": [
+        470
+      ],
+      "nearMembers": [],
+      "maxSimilarity": 1.0,
+      "size": 2
+    },
+    {
+      "groupId": 408,
+      "canonicalId": 477,
+      "canonicalText": "How do Q-learning algorithms calculate the optimal agent policy?",
+      "members": [
+        477,
+        478
+      ],
+      "exactMembers": [
+        478
+      ],
+      "nearMembers": [],
+      "maxSimilarity": 1.0,
+      "size": 2
+    }
+  ],
+  "unansweredQuestions": [
+    {
+      "id": 118,
+      "question": "Can machine learning models predict future construction costs?"
+    },
+    {
+      "id": 119,
+      "question": "Can traffic sensors and smartphones also be used for classification tasks?"
+    },
+    {
+      "id": 120,
+      "question": "How are audio models further refined for specific tasks?"
+    },
+    {
+      "id": 121,
+      "question": "Can speech models automatically improve low-quality audio recordings?"
+    },
+    {
+      "id": 122,
+      "question": "How does number of bedrooms affect home price predictions?"
+    },
+    {
+      "id": 123,
+      "question": "Can location data like zip code improve weather forecasting?"
+    },
+    {
+      "id": 298,
+      "question": "How do you define the number of categories for high-dimensional features?"
+    },
+    {
+      "id": 304,
+      "question": "How do k-modes and k-prototypes expand the k-means algorithm?"
+    },
+    {
+      "id": 305,
+      "question": "What is the computational cost of the k-medoids PAM algorithm?"
+    },
+    {
+      "id": 314,
+      "question": "How do model-based and model-free reinforcement learning differ?"
+    },
+    {
+      "id": 316,
+      "question": "Why do model-based methods struggle with large state spaces?"
+    },
+    {
+      "id": 317,
+      "question": "Can you explain how model-based RL handles large state spaces?"
+    },
+    {
+      "id": 320,
+      "question": "Can reinforcement learning handle very large state-action spaces?"
+    },
+    {
+      "id": 325,
+      "question": "How does Adaptive Dynamic Programming speed up convergence in RL?"
+    },
+    {
+      "id": 326,
+      "question": "What are the specific advantages of ADP over model-free methods?"
+    },
+    {
+      "id": 328,
+      "question": "What are the advantages of using TD-Q learning?"
+    },
+    {
+      "id": 332,
+      "question": "How can genetic algorithms evolve agents in active learning?"
+    },
+    {
+      "id": 342,
+      "question": "What is the benefit of feature crosses for linear models?"
+    },
+    {
+      "id": 348,
+      "question": "Why would I choose embeddings over one-hot encoding for data?"
+    },
+    {
+      "id": 349,
+      "question": "How does the hashing trick compare to embeddings for dimensions?"
+    },
+    {
+      "id": 351,
+      "question": "How does feature engineering like normalization or binning improve model performance?"
+    },
+    {
+      "id": 355,
+      "question": "How does a model’s complexity lead to overfitting?"
+    },
+    {
+      "id": 359,
+      "question": "How do k-means and k-medoids differ in handling outliers?"
+    },
+    {
+      "id": 363,
+      "question": "What are the specific advantages of using a validation set?"
+    },
+    {
+      "id": 365,
+      "question": "How do exploration functions balance rewards in reinforcement learning?"
+    },
+    {
+      "id": 366,
+      "question": "What are the specific advantages of using model-based RL?"
+    },
+    {
+      "id": 367,
+      "question": "Which clustering methods are best for identifying arbitrary-shaped clusters?"
+    },
+    {
+      "id": 368,
+      "question": "What are the scalability challenges for large-scale hierarchical clustering?"
+    },
+    {
+      "id": 374,
+      "question": "What are the risks of crossing two sparse features during engineering?"
+    }
+  ]
+}
